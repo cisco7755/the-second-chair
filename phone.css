@@ -1,0 +1,12 @@
+header, main { padding: 1rem; }
+main { padding-top: 0; }
+h1 { font-size: 1.4rem; margin: 0 0 1rem; }
+#where { margin: 0; color: #FFD58A; font-weight: 700; }
+#parts { display: grid; gap: 1rem; }
+.part { background: #0E3B40; border: 1px solid #1F5257; border-radius: 16px; padding: 1rem; }
+.part h2 { margin: 0; font-size: 1.1rem; }
+.part .hint { margin: .15rem 0 0; font-size: .95rem; }
+.part .words { margin: .9rem 0; white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; -webkit-user-select: text; }
+.part button { width: 100%; min-height: 52px; border: 0; border-radius: 12px; background: #FFB238; color: #04161A; font: inherit; font-weight: 800; }
+.part button.done { background: #FFF8EC; }
+.part button:focus-visible { outline: 3px solid #FFF8EC; outline-offset: 3px; }
